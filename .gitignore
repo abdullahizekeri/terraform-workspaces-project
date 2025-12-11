@@ -1,0 +1,14 @@
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+# Core dumps
+*.core
+
+# IDE specific files (optional but recommended)
+.idea/
+.vscode/
